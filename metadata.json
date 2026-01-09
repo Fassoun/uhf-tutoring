@@ -1,0 +1,8 @@
+{
+  "name": "UHF Tutoring - Expert Support",
+  "description": "A premium academic tutoring platform providing expert support from primary school to university applications, featuring interactive pricing, UCAS strategy, and personalized learning plans.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
